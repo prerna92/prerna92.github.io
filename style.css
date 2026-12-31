@@ -1,0 +1,45 @@
+/* Colours: change these to restyle the whole site */
+:root{--bg:#fff;--ink:#1c1c1c;--soft:#555;--line:#d4d4d4;--accent:#123f7a;--fill:#e6ebf2}
+*{box-sizing:border-box}
+html{color-scheme:light;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.55 Charter,"Bitstream Charter","Iowan Old Style",Georgia,"Times New Roman",serif}
+.wrap{max-width:54rem;margin:0 auto;padding:0 1.5rem}
+a{color:var(--accent);text-underline-offset:.15em;text-decoration-thickness:1px;overflow-wrap:anywhere}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--bg);padding:.5rem 1rem}
+.site{border-bottom:1px solid var(--line)}
+.site .wrap{display:flex;flex-wrap:wrap;gap:.1rem 2rem;align-items:baseline;justify-content:space-between;padding-top:.9rem;padding-bottom:.9rem}
+.name{font-weight:700;color:var(--ink);text-decoration:none}
+nav ul{display:flex;flex-wrap:wrap;gap:0 1.35rem;list-style:none;margin:0;padding:0}
+nav a{display:inline-block;padding:.3rem 0;text-decoration:none;overflow-wrap:normal}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{color:var(--ink);font-weight:700}
+h1,h2,h3{line-height:1.25;margin:0}
+h1{font-size:1.85rem;font-weight:700}
+main>h1{margin:2.25rem 0 1rem}
+h2{font-size:1.25rem;font-weight:700;border-bottom:1px solid var(--line);padding-bottom:.3rem;margin-bottom:.9rem}
+h3{font-size:1.0625rem;font-weight:700;margin:1.1rem 0 .35rem}
+p{margin:0 0 .9rem}
+section{margin:2.1rem 0;scroll-margin-top:1rem}
+section ul{margin:0 0 .9rem;padding-left:1.3rem}
+section li{margin-bottom:.35rem}
+.intro{display:grid;grid-template-columns:1fr 11.5rem;gap:2rem;align-items:start;margin-top:2.25rem}
+.intro h1{margin-bottom:.5rem}
+.intro img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:52% 0}
+.bands{margin:1.5rem 0;max-width:30rem}
+.bands svg{display:block;width:100%;height:auto}
+.bands text{font-family:inherit;font-size:16px;fill:var(--ink)}
+.bands .tick,.bands .val{font-size:15px;fill:var(--soft)}
+.grid{stroke:var(--soft)}.track{fill:var(--fill)}.band{fill:var(--accent)}
+figcaption{color:var(--soft);font-size:.95rem;margin-top:.5rem}
+.c{white-space:nowrap}
+.refs,.pubs{padding-left:2rem;margin:0}
+.refs li{scroll-margin-top:2rem}.refs li:target{background:var(--fill)}
+.pubs li{margin-bottom:.8rem}
+.rows{margin:0 0 .9rem}
+.rows>div{display:grid;grid-template-columns:10.5rem 1fr;gap:1rem;margin-bottom:.65rem}
+dt{color:var(--soft)}dd{margin:0}
+footer{border-top:1px solid var(--line);margin-top:3rem;padding-top:1rem;padding-bottom:1.5rem;color:var(--soft);font-size:.95rem}
+@media (max-width:40rem){.intro{grid-template-columns:1fr;gap:1rem}.intro img{width:10rem;order:-1}.rows>div{grid-template-columns:1fr;gap:0}}
+@media print{.site nav,.skip{display:none}}
